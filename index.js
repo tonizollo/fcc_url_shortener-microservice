@@ -31,7 +31,7 @@ app.get('/', function(req, res) {
 });
 
 // Connect to MongoDB Atlas database
-mongoose.connect(process.env.MONGO_URI, { useNewUrlParser: true, useUnifiedTopology: true });
+mongoose.connect(process.env.MONGODB_URI, { useNewUrlParser: true, useUnifiedTopology: true });
 // Define a schema
 const shortUrlSchema = new mongoose.Schema({
   short_url: Number,
